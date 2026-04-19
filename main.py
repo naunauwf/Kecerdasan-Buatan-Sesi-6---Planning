@@ -63,7 +63,7 @@ class VisualBlockWorld:
         self.holding = None
 
     def solve(self):
-        print("=== MULAI ===")
+        print("=== MULAIIIIIIIIIIIIIIIIIIIII ===")
         self.display("INITIAL")
 
         self.UNSTACK("B","A")
@@ -93,7 +93,7 @@ class VisualBlockWorld:
         self.PICKUP("J")
         self.STACK("J","I")
 
-        print("\n=== SELESAI ===")
+        print("\n=== SELESAIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII ===")
 
 
 # RUN (INI WAJIB ADA!)
